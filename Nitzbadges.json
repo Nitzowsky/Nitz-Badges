@@ -30,7 +30,7 @@
       "id": "hdr10-plus",
       "groupId": "video-tech",
       "name": "HDR10P",
-      "pattern": "(?i)^(?=.*hdr[\\s._-]?10[\\s._-]?(?:\\\\+|plus|p))",
+      "pattern": "(?i)^(?=[\\s\\S]*hdr[\\s._-]?10[\\s._-]?(?:plus\\b|p\\b|\\+))",
       "imageURL": "https://raw.githubusercontent.com/Nitzowsky/Nitz-Badges/refs/heads/main/HDR10%2B.png",
       "tagColor": "#00000000",
       "borderColor": "#00000000",
@@ -43,7 +43,7 @@
       "id": "hdr10",
       "groupId": "video-tech",
       "name": "HDR10",
-      "pattern": "(?i)^(?=.*hdr[\\s._-]?10)(?!.*hdr[\\s._-]?10[\\s._-]?(?:\\\\+|plus|p))",
+      "pattern": "(?i)^(?=[\\s\\S]*hdr[\\s._-]?10\\b)(?![\\s\\S]*hdr[\\s._-]?10[\\s._-]?(?:plus\\b|p\\b|\\+))",
       "imageURL": "https://raw.githubusercontent.com/Nitzowsky/Nitz-Badges/refs/heads/main/HDR10.png",
       "tagColor": "#00000000",
       "borderColor": "#00000000",
@@ -56,7 +56,7 @@
       "id": "hdr",
       "groupId": "video-tech",
       "name": "HDR",
-      "pattern": "(?i)^(?=.*\\bHDR\\b)(?!.*hdr[\\s._-]?10)",
+      "pattern": "(?i)^(?=[\\s\\S]*\\bhdr\\b)(?![\\s\\S]*hdr[\\s._-]?10)",
       "imageURL": "https://raw.githubusercontent.com/Nitzowsky/Nitz-Badges/refs/heads/main/HDR.png",
       "tagColor": "#00000000",
       "borderColor": "#00000000",
@@ -76,7 +76,7 @@
       "textColor": "#00000000",
       "tagStyle": "filled and bordered",
       "isEnabled": true,
-	  "type": "filter"
+      "type": "filter"
     },
     {
       "id": "imax-enhanced",
@@ -89,7 +89,7 @@
       "textColor": "#00000000",
       "tagStyle": "filled and bordered",
       "isEnabled": true,
-      "type": "filter"	  
+      "type": "filter"
     },
     {
       "id": "imax",
