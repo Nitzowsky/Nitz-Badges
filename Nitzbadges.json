@@ -29,7 +29,7 @@
     {
       "id": "hdr10-plus",
       "groupId": "video-tech",
-      "name": "HDR10+",
+      "name": "HDR10P",
       "pattern": "(?i)^(?=.*hdr[\\s._-]?10[\\s._-]?(?:\\\\+|plus|p))",
       "imageURL": "https://raw.githubusercontent.com/Nitzowsky/Nitz-Badges/refs/heads/main/HDR10%2B.png",
       "tagColor": "#00000000",
